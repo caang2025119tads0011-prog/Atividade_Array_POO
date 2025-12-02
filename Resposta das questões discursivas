@@ -1,0 +1,5 @@
+1.O vetor ou array é uma lista de dados que são contados começando do número 0
+
+2. O fixo você define o seu espaço( int n[5]) o específico você define seus valores( int n[] = {20,12,23,44,55})
+
+3.O indece é a posição de cada dado no vetor, o intervalo de int n[10] é de 0 a 9.
